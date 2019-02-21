@@ -1,4 +1,4 @@
-1. Open `~/.config/oomox/colors` on your computer and pick the theme which you are going to upload:
+1. Open `~/.config/oomox/colors` on your computer and pick the theme which you are going to upload.
 
 2. Open colors directory on Themix GitHub: https://github.com/themix-project/oomox/tree/master/colors
 
