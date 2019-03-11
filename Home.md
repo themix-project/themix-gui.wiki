@@ -1,1 +1,1 @@
-Welcome to the oomox wiki!
+Welcome to the Themix wiki!
