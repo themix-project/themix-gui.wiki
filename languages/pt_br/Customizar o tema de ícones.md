@@ -12,7 +12,7 @@
 ### Onde está a customização do tema de ícones?
 
 <p align="center">
-  <img src="../../images/examples/example1.gif" alt="Example 1 – Icons theme customization" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example1.gif" alt="Example 1 – Icons theme customization" width="80%">
 </p>
 
 ### Suru++ 
@@ -20,7 +20,7 @@
 #### Como alterar as cores das pastas e de todos os ícones de 16px?
 
 <p align="center">
-  <img src="../../images/examples/example2.gif" alt="Example 2 – Icons colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example2.gif" alt="Example 2 – Icons colours" width="80%">
 </p>
 
 #### Como habilitar os gradientes de cores de Suru++?
@@ -28,7 +28,7 @@
 É importante observar que ícones de `actions`, `panel` e `status` não suportam gradiente de cores.
 
 <p align="center">
-  <img src="../../images/examples/example3.gif" alt="Example 3 – Gradient Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example3.gif" alt="Example 3 – Gradient Colours" width="80%">
 </p>
 
 ### Suru++ Asprómauros
@@ -38,7 +38,7 @@
 É importante observar que este conjunto de ícones não possui pastas coloridas. Agora as pastas são totalmente monocromáticas e suportam gradientes.
 
 <p align="center">
-  <img src="../../images/examples/example4.gif" alt="Example 4 – Suru++ Asprómauros Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example4.gif" alt="Example 4 – Suru++ Asprómauros Colours" width="80%">
 </p>
 
 #### Como habilitar os gradientes de Suru++ Asprómauros?
@@ -46,13 +46,13 @@
 Como no Suru++, é importante observar que ícones de `actions`, `panel` e `status` não suportam gradiente de cores.
 
 <p align="center">
-  <img src="../../images/examples/example5.gif" alt="Example 5 – Suru++ Asprómauros Gradient Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example5.gif" alt="Example 5 – Suru++ Asprómauros Gradient Colours" width="80%">
 </p>
 
 ### Como exportar o tema dos ícones?
 
 <p align="center">
-  <img src="../../images/examples/example6.gif" alt="Example 6 – Export icons theme" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example6.gif" alt="Example 6 – Export icons theme" width="80%">
 </p>
 
 ### Onde são exportados os temas de ícones?

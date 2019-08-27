@@ -12,7 +12,7 @@
 ### ¿Dónde está la personalización del tema de íconos?
 
 <p align="center">
-  <img src="../../images/examples/example1.gif" alt="Example 1 – Icons theme customization" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example1.gif" alt="Example 1 – Icons theme customization" width="80%">
 </p>
 
 ### Suru++ 
@@ -20,7 +20,7 @@
 #### ¿Cómo cambiar los colores de las carpetas y de todos los íconos de 16px?
 
 <p align="center">
-  <img src="../../images/examples/example2.gif" alt="Example 2 – Icons colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example2.gif" alt="Example 2 – Icons colours" width="80%">
 </p>
 
 #### ¿Cómo habilitar los colores degradados de Suru++?
@@ -28,7 +28,7 @@
 Es importante observar que los íconos de `actions`, `panel` y `status` no son compatibles con el degradado. 
 
 <p align="center">
-  <img src="../../images/examples/example3.gif" alt="Example 3 – Gradient Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example3.gif" alt="Example 3 – Gradient Colours" width="80%">
 </p>
 
 ### Suru++ Asprómauros
@@ -38,7 +38,7 @@ Es importante observar que los íconos de `actions`, `panel` y `status` no son c
 Es importante observar que este tema de íconos no tiene colores de las carpetas. Ahora las carpetas son llenamente monocromáticas y son compatibles con el degradado. 
 
 <p align="center">
-  <img src="../../images/examples/example4.gif" alt="Example 4 – Suru++ Asprómauros Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example4.gif" alt="Example 4 – Suru++ Asprómauros Colours" width="80%">
 </p>
 
 #### ¿Cómo habilitar los degradados de Suru++ Asprómauros?
@@ -46,13 +46,13 @@ Es importante observar que este tema de íconos no tiene colores de las carpetas
 Así como Suru++, es importante observar que los íconos de `actions`, `panel` y `status` no son compatibles con el degradaodo. 
 
 <p align="center">
-  <img src="../../images/examples/example5.gif" alt="Example 5 – Suru++ Asprómauros Gradient Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example5.gif" alt="Example 5 – Suru++ Asprómauros Gradient Colours" width="80%">
 </p>
 
 ### ¿Cómo exportar el tema de iconos?
 
 <p align="center">
-  <img src="../../images/examples/example6.gif" alt="Example 6 – Export icons theme" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example6.gif" alt="Example 6 – Export icons theme" width="80%">
 </p>
 
 ### ¿Dónde está el tema de íconos exportado?

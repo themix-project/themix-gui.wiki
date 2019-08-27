@@ -12,7 +12,7 @@
 ### Waar is het aanpassing van pictogrammenthema?
 
 <p align="center">
-  <img src="../../images/examples/example1.gif" alt="Example 1 – Icons theme customization" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example1.gif" alt="Example 1 – Icons theme customization" width="80%">
 </p>
 
 ### Suru++ 
@@ -20,7 +20,7 @@
 #### Hoe de kleuren van mappen en van alle 16px pictogrammen veranderen?
 
 <p align="center">
-  <img src="../../images/examples/example2.gif" alt="Example 2 – Icons colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example2.gif" alt="Example 2 – Icons colours" width="80%">
 </p>
 
 #### Hoe kleurengradiënt van Suru++ te activeren?
@@ -28,7 +28,7 @@
 Het is belangrijk om te merken dat pictogrammen van `actions`, `panel` en `status` niet compatibel met de kleurengradiënt.
 
 <p align="center">
-  <img src="../../images/examples/example3.gif" alt="Example 3 – Gradient Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example3.gif" alt="Example 3 – Gradient Colours" width="80%">
 </p>
 
 ### Suru++ Asprómauros
@@ -38,7 +38,7 @@ Het is belangrijk om te merken dat pictogrammen van `actions`, `panel` en `statu
 Het is belangrijk op te merken dat deze pictogrammen geen kleurrijke mappen hebben. Nu zijn mappen volledig monochromatisch en compatibel met de kleurengradiënt.
 
 <p align="center">
-  <img src="../../images/examples/example4.gif" alt="Example 4 – Suru++ Asprómauros Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example4.gif" alt="Example 4 – Suru++ Asprómauros Colours" width="80%">
 </p>
 
 #### Hoe kleurengradiënt van Suru++ Asprómauros te aktiveren?
@@ -46,13 +46,13 @@ Het is belangrijk op te merken dat deze pictogrammen geen kleurrijke mappen hebb
 Als Suru++, is het belangrijk op te merken dat de pictogrammen van `actions`, `panel` en `status` niet compatibel met de kleurengradiënt.
 
 <p align="center">
-  <img src="../../images/examples/example5.gif" alt="Example 5 – Suru++ Asprómauros Gradient Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example5.gif" alt="Example 5 – Suru++ Asprómauros Gradient Colours" width="80%">
 </p>
 
 ### Hoe pictogrammenthema exporteren?
 
 <p align="center">
-  <img src="../../images/examples/example6.gif" alt="Example 6 – Export icons theme" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example6.gif" alt="Example 6 – Export icons theme" width="80%">
 </p>
 
 ### Waar zijn geëxporteerde pictogrammenthema's?

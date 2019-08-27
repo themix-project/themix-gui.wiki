@@ -12,7 +12,7 @@
 ### Wo ist die Anpassung des Ikonen-Themas?
 
 <p align="center">
-  <img src="../../images/examples/example1.gif" alt="Example 1 – Icons theme customization" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example1.gif" alt="Example 1 – Icons theme customization" width="80%">
 </p>
 
 ### Suru++ 
@@ -20,7 +20,7 @@
 #### Wie kann ich die Farben von Ordnern und allen 16px-Ikonen änderen?
 
 <p align="center">
-  <img src="../../images/examples/example2.gif" alt="Example 2 – Icons colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example2.gif" alt="Example 2 – Icons colours" width="80%">
 </p>
 
 #### Wie kann ich die Verlaufsfarben von Suru++ aktivieren?
@@ -28,7 +28,7 @@
 Es ist wichtig zu beachten, dass Ikonen `actions`, `panel` und `status` nicht kompatibel mit der Verlaufsfarb. 
 
 <p align="center">
-  <img src="../../images/examples/example3.gif" alt="Example 3 – Gradient Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example3.gif" alt="Example 3 – Gradient Colours" width="80%">
 </p>
 
 ### Suru++ Asprómauros
@@ -38,7 +38,7 @@ Es ist wichtig zu beachten, dass Ikonen `actions`, `panel` und `status` nicht ko
 Es ist wichtig zu beachten, dass dieses Ikonen-Thema keine farbige Ordner haben. Jetzt sind Ordner voll einfarbig und kompatibel mit den Verlaufsfarben.
 
 <p align="center">
-  <img src="../../images/examples/example4.gif" alt="Example 4 – Suru++ Asprómauros Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example4.gif" alt="Example 4 – Suru++ Asprómauros Colours" width="80%">
 </p>
 
 #### Wie kann ich Verlausfarben von Suru++ Asprómauros aktivieren?
@@ -46,13 +46,13 @@ Es ist wichtig zu beachten, dass dieses Ikonen-Thema keine farbige Ordner haben.
 Wie Suru++, ist es wichtig zu beachten, dass Ikonen `actions`, `panel` und `status` nicht kompatibel mit der Verlaufsfarb. 
 
 <p align="center">
-  <img src="../../images/examples/example5.gif" alt="Example 5 – Suru++ Asprómauros Gradient Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example5.gif" alt="Example 5 – Suru++ Asprómauros Gradient Colours" width="80%">
 </p>
 
 ### Wie das Ikonen-Thema exportieren?
 
 <p align="center">
-  <img src="../../images/examples/example6.gif" alt="Example 6 – Export icons theme" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example6.gif" alt="Example 6 – Export icons theme" width="80%">
 </p>
 
 ### Wo sind exportierte Ikonen-Themas?

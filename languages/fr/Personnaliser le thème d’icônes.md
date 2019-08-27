@@ -12,7 +12,7 @@
 ### Où est la personnalisation du thème des icônes ?
 
 <p align="center">
-  <img src="../../images/examples/example1.gif" alt="Example 1 – Icons theme customization" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example1.gif" alt="Example 1 – Icons theme customization" width="80%">
 </p>
 
 ### Suru++ 
@@ -20,7 +20,7 @@
 #### Comment changer les couleurs des dossiers et de toutes les icônes de 16px ?
 
 <p align="center">
-  <img src="../../images/examples/example2.gif" alt="Example 2 – Icons colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example2.gif" alt="Example 2 – Icons colours" width="80%">
 </p>
 
 #### Comment activer les dégradés de couleurs de Suru++ ?
@@ -28,7 +28,7 @@
 Il est important de noter que les icônes de `actions`, `panel` et `status` ne sont pas compatibles avec le dégradé.
 
 <p align="center">
-  <img src="../../images/examples/example3.gif" alt="Example 3 – Gradient Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example3.gif" alt="Example 3 – Gradient Colours" width="80%">
 </p>
 
 ### Suru++ Asprómauros
@@ -38,7 +38,7 @@ Il est important de noter que les icônes de `actions`, `panel` et `status` ne s
 Il est important de noter que ce thème d’icônes n’a pas de dossiers colorés. Maintenant, les dossiers sont entièrement monochromatiques et sont compatibles avec le dégradé.
 
 <p align="center">
-  <img src="../../images/examples/example4.gif" alt="Example 4 – Suru++ Asprómauros Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example4.gif" alt="Example 4 – Suru++ Asprómauros Colours" width="80%">
 </p>
 
 #### Comment activer les dégradés de couleurs de Suru++ Asprómauros ?
@@ -46,13 +46,13 @@ Il est important de noter que ce thème d’icônes n’a pas de dossiers color�
 Comme Suru++, il est important de noter que les icônes de `actions`, `panel` et `status` ne sont pas compatibles avec le dégradé.
 
 <p align="center">
-  <img src="../../images/examples/example5.gif" alt="Example 5 – Suru++ Asprómauros Gradient Colours" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example5.gif" alt="Example 5 – Suru++ Asprómauros Gradient Colours" width="80%">
 </p>
 
 ### Comment exporter le thème des icônes ?
 
 <p align="center">
-  <img src="../../images/examples/example6.gif" alt="Example 6 – Export icons theme" width="80%">
+  <img src="https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/example6.gif" alt="Example 6 – Export icons theme" width="80%">
 </p>
 
 ### Où est le thème d'icônes exporté ?
