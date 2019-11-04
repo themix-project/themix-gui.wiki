@@ -1,1 +1,1 @@
-* GPL3 © 2018-2019 Oomox by Yauhen Kirylau and Nana. 
+* GPL3 © 2018-2019 Oomox by Themix-project
