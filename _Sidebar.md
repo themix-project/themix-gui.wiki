@@ -1,20 +1,18 @@
 # Manual
 
+<summary><img src="images/flags/en_UK.png" alt="English"               align="top" height="16px"> English</summary>
+
+- [How to contribute your theme from Github website](How-to-contribute-your-theme-from-Github-website)
+- [How to import and export Base16 themes in Themix Oomox](How-to-import-and-export-Base16-themes-in-Themix-Oomox)
+- [Customizing icon themes](Customizing-icon-themes)
+
+
 <details>
   <summary><img src="images/flags/de.png"    alt="Deutsch"               align="top" height="16px"> Deutsch</summary>
 
 - [Wie deinen Thema aus dem Github-Website beitragen können](Wie-deinen-Thema-aus-dem-Github-Website-beitragen-können)
 - [Wie die Base16-Themas beim Themix Oomox importieren und exportieren](Wie-die-Base16-Themas-beim-Themix-Oomox-importieren-und-exportieren)
 - [Zu das Ikonen-Thema anpassen](Zu-das-Ikonen-Thema-anpassen)
-
-</details>
-
-<details>
-    <summary><img src="images/flags/en_UK.png" alt="English"               align="top" height="16px"> English</summary>
-
-- [How to contribute your theme from Github website](How-to-contribute-your-theme-from-Github-website)
-- [How to import and export Base16 themes in Themix Oomox](How-to-import-and-export-Base16-themes-in-Themix-Oomox)
-- [Customizing icon themes](Customizing-icon-themes)
 
 </details>
 
