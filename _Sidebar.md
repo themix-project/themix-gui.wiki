@@ -1,6 +1,6 @@
 # Manual
 
-<summary><img src="images/flags/en_UK.png" alt="English"               align="top" height="16px"> English</summary>
+<summary>🇬🇧 English</summary>
 
 - [How to contribute your theme from Github website](How-to-contribute-your-theme-from-Github-website)
 - [How to import and export Base16 themes in Themix Oomox](How-to-import-and-export-Base16-themes-in-Themix-Oomox)
@@ -8,7 +8,7 @@
 
 
 <details>
-  <summary><img src="images/flags/de.png"    alt="Deutsch"               align="top" height="16px"> Deutsch</summary>
+  <summary>🇩🇪 Deutsch</summary>
 
 - [Wie deinen Thema aus dem Github-Website beitragen können](Wie-deinen-Thema-aus-dem-Github-Website-beitragen-können)
 - [Wie die Base16-Themas beim Themix Oomox importieren und exportieren](Wie-die-Base16-Themas-beim-Themix-Oomox-importieren-und-exportieren)
@@ -17,7 +17,7 @@
 </details>
 
 <details>
-  <summary><img src="images/flags/es.png"    alt="Español"               align="top" height="16px"> Español</summary>
+  <summary>🇪🇸 Español</summary>
 
 - [Cómo contribuir con su tema el sitio web de Github](Cómo-contribuir-con-su-tema-el-sitio-web-de-Github)
 - [Cómo importar y exportar temas de Base16 en el Themix Oomox](Cómo-importar-y-exportar-temas-de-Base16-en-el-Themix-Oomox)
@@ -26,7 +26,7 @@
 </details>
 
 <details>
-  <summary><img src="images/flags/fr.png"    alt="Français"              align="top" height="16px"> Français</summary>
+  <summary>🇫🇷 Français</summary>
 
 - [Comment contribuer à votre thème du site de Github](Comment-contribuer-à-votre-thème-du-site-de-Github)
 - [Comment importer et exporter des thèmes Base16 dans le Themix Oomox](Comment-importer-et-exporter-des-thèmes-Base16-dans-le-Themix-Oomox)
@@ -35,7 +35,7 @@
 </details>
 
 <details>
-    <summary><img src="images/flags/it.png"    alt="Italiano"              align="top" height="16px"> Italiano</summary>
+    <summary>🇮🇹 Italiano</summary>
 
 - [Come importare ed esportare temi Base16 in Themix Oomox](Come-importare-ed-esportare-temi-Base16-in-Themix-Oomox)
 - [Come contribuire con il tuo tema dal sito di Github](Come-contribuire-con-il-tuo-tema-dal-sito-di-Github)
@@ -44,7 +44,7 @@
 </details>
 
 <details>
-  <summary><img src="images/flags/nl.png"    alt="Nederlands"            align="top" height="16px"> Nederlands</summary>
+  <summary>🇳🇱 Nederlands</summary>
 
 - [Hoe uw thema uit GitHub-website bijdragen](Hoe-uw-thema-uit-GitHub-website-bijdragen)
 - [Hoe de Base16-thema’s naar Themix Oomox importeren en exporteren](Hoe-de-Base16-thema’s-naar-Themix-Oomox-importeren-en-exporteren)
@@ -53,7 +53,7 @@
 </details>
 
 <details>
-    <summary><img src="images/flags/pt_br.png" alt="Português brasileiro"  align="top" height="16px"> Português brasileiro</summary>
+    <summary>🇧🇷 Português brasileiro</summary>
 
 - [Como contribuir o seu tema a partir do site do GitHub](Como-contribuir-o-seu-tema-a-partir-do-site-do-GitHub)
 - [Como importar e exportar os temas Base16 no Themix Oomox](Como-importar-e-exportar-os-temas-Base16-no-Themix-Oomox)
@@ -62,7 +62,7 @@
 </details>
 
 <details>
-  <summary><img src="images/flags/pt_eu.png" alt="Português europeu"     align="top" height="16px"> Português europeu</summary>
+  <summary>🇵🇹 Português europeu</summary>
 
 - [Como contribuir o teu tema a partir do sítio do GitHub](Como-contribuir-o-teu-tema-a-partir-do-sítio-do-GitHub)
 - [Importar e exportar os temas Base16 no Themix Oomox](Importar-e-exportar-os-temas-Base16-no-Themix-Oomox)
