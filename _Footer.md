@@ -1,1 +1,1 @@
-* GPL3 © 2018-2019 Oomox by Themix-project
+* GPL3 © 2018-2024 Oomox by Themix-project
