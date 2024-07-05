@@ -6,18 +6,18 @@
 
 3. Cria um novo ficheiro:
 
-![](https://i.imgur.com/QP4kOjY.png)
+![](https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/contribute_1.png)
 
 4. Introduz o nome do teu tema:
 
-![](https://i.imgur.com/mUiWw3Y.png)
+![](https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/contribute_2.png)
 
 1. Cola o conteúdo do tema do ficheiro no directório `~/.config/oomox/colors/`:
 
-![](https://i.imgur.com/LPaCL5c.png)
+![](https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/contribute_3.png)
 
 1. Propõe um novo ficheiro (que criará uma *pull request*):
 
-![](https://i.imgur.com/J5s5icp.png)
+![](https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/contribute_4.png)
 
 7. :fireworks:

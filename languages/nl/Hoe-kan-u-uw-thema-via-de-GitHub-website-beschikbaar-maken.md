@@ -6,19 +6,19 @@
 
 3. Maak een nieuw bestand:
 
-![](https://i.imgur.com/QP4kOjY.png)
+![](https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/contribute_1.png)
 
 1. Schrijf uw themanaam:
 
-![](https://i.imgur.com/mUiWw3Y.png)
+![](https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/contribute_2.png)
 
 5. Plak de thema-inhoud uit het bestand naar `~/.config/oomox/colors/`:
 
-![](https://i.imgur.com/LPaCL5c.png)
+![](https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/contribute_3.png)
 
 1. Stel een nieuw bestand voor (waarmee een pull request zal maken):
 
-![](https://i.imgur.com/J5s5icp.png)
+![](https://raw.githubusercontent.com/wiki/themix-project/oomox/images/examples/contribute_4.png)
 
 7. :fireworks:
 
